@@ -291,7 +291,7 @@ AGGIORNARE I DATI:
 */
 
 const leagueName = "BGBigReunion";
-const gameweek = 19; // ultima giornata conclusa
+const gameweek = 23; // ultima giornata conclusa
 
 /* RISULTATI DELLE GIORNATE CONCLUSE */
 
@@ -429,7 +429,35 @@ const results = [
   {week:19, date:"30 NOVEMBRE", away:"Golden State", awayScore:95.6, home:"Portland", homeScore:127.2, id:"9/11"},
   {week:19, date:"30 NOVEMBRE", away:"giordi", awayScore:133.0, home:"Paerfetto", homeScore:114.9, id:"8/12"},
   {week:19, date:"30 NOVEMBRE", away:"Coca", awayScore:72.5, home:"Monty", homeScore:114.0, id:"7/13"},
-  {week:19, date:"30 NOVEMBRE", away:"rualis", awayScore:114.4, home:"Detroit", homeScore:104.0, id:"6/14"}
+  {week:19, date:"30 NOVEMBRE", away:"rualis", awayScore:114.4, home:"Detroit", homeScore:104.0, id:"6/14"},
+  {week:20, date:"2 DICEMBRE", away:"Miami", awayScore:137.0, home:"Semsonite", homeScore:86.4, id:"4/1"},
+  {week:20, date:"2 DICEMBRE", away:"rualis", awayScore:90.6, home:"Gradisca", homeScore:87.9, id:"6/2"},
+  {week:20, date:"2 DICEMBRE", away:"Ufficio", awayScore:124.7, home:"VaSulMus", homeScore:89.8, id:"5/3"},
+  {week:20, date:"2 DICEMBRE", away:"Detroit", awayScore:126.9, home:"Coca", homeScore:95.5, id:"14/7"},
+  {week:20, date:"2 DICEMBRE", away:"Monty", awayScore:125.6, home:"giordi", homeScore:101.0, id:"13/8"},
+  {week:20, date:"2 DICEMBRE", away:"Paerfetto", awayScore:140.6, home:"Golden State", homeScore:130.8, id:"12/9"},
+  {week:20, date:"2 DICEMBRE", away:"Portland", awayScore:136.0, home:"Wisp", homeScore:117.2, id:"11/10"},
+  {week:21, date:"7 DICEMBRE", away:"Ufficio", awayScore:148.7, home:"Miami", homeScore:117.0, id:"5/4"},
+  {week:21, date:"7 DICEMBRE", away:"VaSulMus", awayScore:119.7, home:"rualis", homeScore:116.3, id:"3/6"},
+  {week:21, date:"7 DICEMBRE", away:"Gradisca", awayScore:116.7, home:"Coca", homeScore:99.5, id:"2/7"},
+  {week:21, date:"7 DICEMBRE", away:"Semsonite", awayScore:104.3, home:"Portland", homeScore:108.1, id:"1/11"},
+  {week:21, date:"7 DICEMBRE", away:"Wisp", awayScore:150.4, home:"Paerfetto", homeScore:105.1, id:"10/12"},
+  {week:21, date:"7 DICEMBRE", away:"Golden State", awayScore:176.4, home:"Monty", homeScore:125.2, id:"9/13"},
+  {week:21, date:"7 DICEMBRE", away:"giordi", awayScore:89.2, home:"Detroit", homeScore:114.3, id:"8/14"},
+  {week:22, date:"10 DICEMBRE", away:"Ufficio", awayScore:129.6, home:"Semsonite", homeScore:144.1, id:"5/1"},
+  {week:22, date:"10 DICEMBRE", away:"giordi", awayScore:116.5, home:"Gradisca", homeScore:86.2, id:"8/2"},
+  {week:22, date:"10 DICEMBRE", away:"Coca", awayScore:131.0, home:"VaSulMus", homeScore:125.6, id:"7/3"},
+  {week:22, date:"10 DICEMBRE", away:"rualis", awayScore:88.4, home:"Miami", homeScore:150.5, id:"6/4"},
+  {week:22, date:"10 DICEMBRE", away:"Detroit", awayScore:104.1, home:"Golden State", homeScore:113.8, id:"14/9"},
+  {week:22, date:"10 DICEMBRE", away:"Monty", awayScore:125.3, home:"Wisp", homeScore:107.7, id:"13/10"},
+  {week:22, date:"10 DICEMBRE", away:"Paerfetto", awayScore:100.9, home:"Portland", homeScore:161.1, id:"12/11"},
+  {week:23, date:"12 DICEMBRE", away:"Ufficio", awayScore:183.4, home:"rualis", homeScore:131.8, id:"5/6"},
+  {week:23, date:"12 DICEMBRE", away:"Miami", awayScore:130.9, home:"Coca", homeScore:132.0, id:"4/7"},
+  {week:23, date:"12 DICEMBRE", away:"VaSulMus", awayScore:119.2, home:"giordi", homeScore:101.0, id:"3/8"},
+  {week:23, date:"12 DICEMBRE", away:"Gradisca", awayScore:107.8, home:"Golden State", homeScore:127.0, id:"2/9"},
+  {week:23, date:"12 DICEMBRE", away:"Semsonite", awayScore:165.3, home:"Paerfetto", homeScore:110.1, id:"1/12"},
+  {week:23, date:"12 DICEMBRE", away:"Portland", awayScore:180.7, home:"Monty", homeScore:107.9, id:"11/13"},
+  {week:23, date:"12 DICEMBRE", away:"Wisp", awayScore:137.3, home:"Detroit", homeScore:127.2, id:"10/14"}
 
 ];
 
@@ -438,32 +466,41 @@ const results = [
 
 const upcoming = [
 
-  // GIORNATA 20 - 2 DICEMBRE
-  {week:20, date:"2 DICEMBRE", away:"Miami", home:"Semsonite", id:"4/1"},
-  {week:20, date:"2 DICEMBRE", away:"rualis", home:"Gradisca", id:"6/2"},
-  {week:20, date:"2 DICEMBRE", away:"Ufficio", home:"VaSulMus", id:"5/3"},
-  {week:20, date:"2 DICEMBRE", away:"Detroit", home:"Coca", id:"14/7"},
-  {week:20, date:"2 DICEMBRE", away:"Monty", home:"giordi", id:"13/8"},
-  {week:20, date:"2 DICEMBRE", away:"Paerfetto", home:"Golden State", id:"12/9"},
-  {week:20, date:"2 DICEMBRE", away:"Portland", home:"Wisp", id:"11/10"},
+  // GIORNATA 24 - 15 DICEMBRE
+  {week:24, date:"15 DICEMBRE", away:"rualis", home:"Semsonite", id:"6/1"},
+  {week:24, date:"15 DICEMBRE", away:"Wisp", home:"Gradisca", id:"10/2"},
+  {week:24, date:"15 DICEMBRE", away:"VaSulMus", home:"Golden State", id:"3/9"},
+  {week:24, date:"15 DICEMBRE", away:"giordi", home:"Miami", id:"8/4"},
+  {week:24, date:"15 DICEMBRE", away:"Coca", home:"Ufficio", id:"7/5"},
+  {week:24, date:"15 DICEMBRE", away:"Detroit", home:"Portland", id:"14/11"},
+  {week:24, date:"15 DICEMBRE", away:"Monty", home:"Paerfetto", id:"13/12"},
 
-  // GIORNATA 21 - 12 DICEMBRE
-  {week:21, date:"12 DICEMBRE", away:"Semsonite", home:"Portland", id:"1/11"},
-  {week:21, date:"12 DICEMBRE", away:"Gradisca", home:"Coca", id:"2/7"},
-  {week:21, date:"12 DICEMBRE", away:"VaSulMus", home:"rualis", id:"3/6"},
-  {week:21, date:"12 DICEMBRE", away:"Ufficio", home:"Miami", id:"5/4"},
-  {week:21, date:"12 DICEMBRE", away:"giordi", home:"Detroit", id:"8/14"},
-  {week:21, date:"12 DICEMBRE", away:"Golden State", home:"Monty", id:"9/13"},
-  {week:21, date:"12 DICEMBRE", away:"Wisp", home:"Paerfetto", id:"10/12"},
+  // GIORNATA 25 - 17 DICEMBRE
+  {week:25, date:"17 DICEMBRE", away:"Semsonite", home:"Monty", id:"1/13"},
+  {week:25, date:"17 DICEMBRE", away:"Gradisca", home:"Portland", id:"2/11"},
+  {week:25, date:"17 DICEMBRE", away:"VaSulMus", home:"Wisp", id:"3/10"},
+  {week:25, date:"17 DICEMBRE", away:"Miami", home:"Golden State", id:"4/9"},
+  {week:25, date:"17 DICEMBRE", away:"Ufficio", home:"giordi", id:"5/8"},
+  {week:25, date:"17 DICEMBRE", away:"Coca", home:"rualis", id:"7/6"},
+  {week:25, date:"17 DICEMBRE", away:"Paerfetto", home:"Detroit", id:"12/14"},
 
-  // GIORNATA 22 - 15 DICEMBRE
-  {week:22, date:"15 DICEMBRE", away:"Ufficio", home:"Semsonite", id:"5/1"},
-  {week:22, date:"15 DICEMBRE", away:"giordi", home:"Gradisca", id:"8/2"},
-  {week:22, date:"15 DICEMBRE", away:"Coca", home:"VaSulMus", id:"7/3"},
-  {week:22, date:"15 DICEMBRE", away:"rualis", home:"Miami", id:"6/4"},
-  {week:22, date:"15 DICEMBRE", away:"Detroit", home:"Golden State", id:"14/9"},
-  {week:22, date:"15 DICEMBRE", away:"Monty", home:"Wisp", id:"13/10"},
-  {week:22, date:"15 DICEMBRE", away:"Paerfetto", home:"Portland", id:"12/11"}
+  // GIORNATA 26 - 19 DICEMBRE
+  {week:26, date:"19 DICEMBRE", away:"Coca", home:"Semsonite", id:"7/1"},
+  {week:26, date:"19 DICEMBRE", away:"Paerfetto", home:"Gradisca", id:"12/2"},
+  {week:26, date:"19 DICEMBRE", away:"Portland", home:"VaSulMus", id:"11/3"},
+  {week:26, date:"19 DICEMBRE", away:"Wisp", home:"Miami", id:"10/4"},
+  {week:26, date:"19 DICEMBRE", away:"Golden State", home:"Ufficio", id:"9/5"},
+  {week:26, date:"19 DICEMBRE", away:"giordi", home:"rualis", id:"8/6"},
+  {week:26, date:"19 DICEMBRE", away:"Detroit", home:"Monty", id:"14/13"},
+
+  // GIORNATA 27 - 21 DICEMBRE
+  {week:27, date:"21 DICEMBRE", away:"Semsonite", home:"Detroit", id:"1/14"},
+  {week:27, date:"21 DICEMBRE", away:"Gradisca", home:"Monty", id:"2/13"},
+  {week:27, date:"21 DICEMBRE", away:"VaSulMus", home:"Paerfetto", id:"3/12"},
+  {week:27, date:"21 DICEMBRE", away:"Miami", home:"Portland", id:"4/11"},
+  {week:27, date:"21 DICEMBRE", away:"Ufficio", home:"Wisp", id:"5/10"},
+  {week:27, date:"21 DICEMBRE", away:"rualis", home:"Golden State", id:"6/9"},
+  {week:27, date:"21 DICEMBRE", away:"Coca", home:"giordi", id:"7/8"}
 ];
 
 
@@ -582,16 +619,16 @@ function pageHeader(title,page) {
 }
 
 
-/* COMMENTI GAME 19 */
+/* COMMENTI GAME 23 */
 
-const game19Comments = [
-  {title:"Miami", text:"Supera VaSulMus per 144.7 a 115.5."},
-  {title:"Ufficio", text:"Batte Gradisca per 147.5 a 84.3."},
-  {title:"Semsonite", text:"Supera Wisp per 168.0 a 133.6."},
-  {title:"Portland", text:"Vince contro Golden State per 127.2 a 95.6."},
-  {title:"giordi", text:"Batte Paerfetto per 133.0 a 114.9."},
-  {title:"Monty", text:"Supera Coca per 114.0 a 72.5."},
-  {title:"rualis", text:"Batte Detroit per 114.4 a 104.0."}
+const game23Comments = [
+  {title:"Ufficio", text:"Supera rualis per 183.4 a 131.8 e firma il miglior punteggio della giornata."},
+  {title:"Coca", text:"Batte Miami per 132.0 a 130.9 in una sfida molto equilibrata."},
+  {title:"VaSulMus", text:"Supera giordi per 119.2 a 101.0."},
+  {title:"Golden State", text:"Vince contro Gradisca per 127.0 a 107.8."},
+  {title:"Semsonite", text:"Batte Paerfetto per 165.3 a 110.1."},
+  {title:"Portland", text:"Realizza 180.7 punti e supera Monty."},
+  {title:"Wisp", text:"Supera Detroit per 137.3 a 127.2."}
 ];
 
 /* PAGINA 201 - RISULTATI */
@@ -619,7 +656,7 @@ function renderResults() {
 
     }).join("");
 
-  const comments = game19Comments.map(c => `
+  const comments = game23Comments.map(c => `
     <div class="comment">
       <strong>${esc(c.title)}:</strong> ${esc(c.text)}
     </div>
@@ -628,7 +665,7 @@ function renderResults() {
   return pageHeader("RISULTATI DELLA LEGA","201") +
 
     `<p class="notice">
-      Giornate fantasy 1–19 · 133 incontri conclusi.
+      Giornate fantasy 1–23 · 161 incontri conclusi.
       La squadra evidenziata in verde è la vincitrice.
     </p>
 
@@ -649,15 +686,15 @@ function renderResults() {
     </div>
 
     <div class="panel">
-      <h2>◈ COMMENTI E RISULTATI - GAME 19</h2>
+      <h2>◈ COMMENTI E RISULTATI - GAME 23</h2>
       ${comments}
     </div>
 
     <div class="panel">
       <h2>◈ PROSSIMO APPUNTAMENTO</h2>
       <p class="notice">
-        La Game 19 si è conclusa il 24 novembre.
-        La prossima giornata è la Game 17, in programma il 27 novembre.
+        La Game 23 si è conclusa il 12 dicembre.
+        La prossima giornata è la Game 24, in programma il 15 dicembre.
       </p>
     </div>`;
 
@@ -687,7 +724,7 @@ function renderStandings() {
   return pageHeader("CLASSIFICA GENERALE","202") +
 
     `<p class="notice">
-      Classifica aggiornata dopo la Game 19 · 133 incontri disputati.
+      Classifica aggiornata dopo la Game 23 · 161 incontri disputati.
     </p>
 
     <div style="overflow-x:auto">
@@ -742,8 +779,8 @@ function renderHighlights() {
     g => g.awayScore!==g.homeScore
   ).length;
 
-  const game19Best = [...results]
-    .filter(g => g.week===19)
+  const game23Best = [...results]
+    .filter(g => g.week===23)
     .flatMap(g => [
       {team:g.away,score:g.awayScore},
       {team:g.home,score:g.homeScore}
@@ -799,13 +836,13 @@ function renderHighlights() {
       </section>
 
       <section class="panel">
-        <h2>◈ MIGLIOR PUNTEGGIO GAME 19</h2>
+        <h2>◈ MIGLIOR PUNTEGGIO GAME 23</h2>
         <div class="highlight" style="font-size:1.45rem">
-          ${fmt(game19Best.score)}
+          ${fmt(game23Best.score)}
         </div>
-        <p class="green">${esc(game19Best.team)}</p>
+        <p class="green">${esc(game23Best.team)}</p>
         <p class="notice">
-          Il miglior risultato individuale della Game 19.
+          Il miglior risultato individuale della Game 23.
         </p>
       </section>
 
@@ -890,32 +927,41 @@ function renderRecords() {
 /* COMMENTI PROSSIME GIORNATE */
 
 const upcomingComments = {
-  20: [
-    "Miami affronta Semsonite nella prima sfida della Game 20.",
-    "rualis incontra Gradisca.",
-    "Ufficio sfida VaSulMus.",
-    "Detroit affronta Coca.",
-    "Monty incontra giordi.",
-    "Paerfetto sfida Golden State.",
-    "Portland affronta Wisp."
+  24: [
+    "rualis affronta Semsonite nella Game 24.",
+    "Wisp sfida Gradisca.",
+    "VaSulMus incontra Golden State.",
+    "giordi affronta Miami.",
+    "Coca sfida Ufficio.",
+    "Detroit incontra Portland.",
+    "Monty affronta Paerfetto."
   ],
-  21: [
-    "Semsonite affronta Portland.",
-    "Gradisca incontra Coca.",
-    "VaSulMus sfida rualis.",
-    "Ufficio affronta Miami.",
-    "giordi incontra Detroit.",
-    "Golden State sfida Monty.",
-    "Wisp affronta Paerfetto."
+  25: [
+    "Semsonite affronta Monty.",
+    "Gradisca sfida Portland.",
+    "VaSulMus incontra Wisp.",
+    "Miami affronta Golden State.",
+    "Ufficio sfida giordi.",
+    "Coca incontra rualis.",
+    "Paerfetto affronta Detroit."
   ],
-  22: [
-    "Ufficio affronta Semsonite.",
-    "giordi incontra Gradisca.",
-    "Coca sfida VaSulMus.",
-    "rualis affronta Miami.",
-    "Detroit incontra Golden State.",
-    "Monty sfida Wisp.",
-    "Paerfetto affronta Portland."
+  26: [
+    "Coca affronta Semsonite.",
+    "Paerfetto sfida Gradisca.",
+    "Portland incontra VaSulMus.",
+    "Wisp affronta Miami.",
+    "Golden State sfida Ufficio.",
+    "giordi incontra rualis.",
+    "Detroit affronta Monty."
+  ],
+  27: [
+    "Semsonite affronta Detroit.",
+    "Gradisca sfida Monty.",
+    "VaSulMus incontra Paerfetto.",
+    "Miami affronta Portland.",
+    "Ufficio sfida Wisp.",
+    "rualis incontra Golden State.",
+    "Coca affronta giordi."
   ]
 };
 
@@ -925,7 +971,7 @@ const upcomingComments = {
 function renderSchedule() {
 
   let content = "";
-  const scheduleWeeks = [20, 21, 22];
+  const scheduleWeeks = [24, 25, 26, 27];
 
   scheduleWeeks.forEach(week => {
 
@@ -991,7 +1037,7 @@ function renderSchedule() {
 
   return pageHeader("PROSSIMI INCONTRI", "205") +
     `<p class="notice">
-      Calendario delle Game 20, 21 e 22.
+      Calendario delle Game 24, 25, 26 e 27.
       Seleziona MATCHUP per aprire la partita su Sports.ws.
     </p>
     ${content}
@@ -1027,11 +1073,11 @@ function showPage(page) {
   });
 
   const labels = {
-    "201":"RISULTATI GARE 1–19",
-    "202":"CLASSIFICA DOPO GARA 19",
+    "201":"RISULTATI GARE 1–23",
+    "202":"CLASSIFICA DOPO GARA 23",
     "203":"MOMENTI DELLA LEGA",
     "204":"RECORD PROVVISORI",
-    "205":"GARE 20–22 · IN PROGRAMMA"
+    "205":"GARE 24–27 · IN PROGRAMMA"
   };
 
   document.getElementById("current-label").textContent =
@@ -1039,9 +1085,9 @@ function showPage(page) {
 
   document.getElementById("ticker").textContent =
     page==="202"
-      ? "CLASSIFICA AGGIORNATA AUTOMATICAMENTE DOPO LA GAME 19"
+      ? "CLASSIFICA AGGIORNATA AUTOMATICAMENTE DOPO LA GAME 23"
       : page==="205"
-        ? "GAME 20: 2 DICEMBRE · GAME 21: 12 DICEMBRE · GAME 22: 15 DICEMBRE"
+        ? "GAME 24: 15 DICEMBRE · GAME 25: 17 DICEMBRE · GAME 26: 19 DICEMBRE · GAME 27: 21 DICEMBRE"
         : "BGBIGREUNION — RISULTATI E STATISTICHE DELLA LEGA";
 
 }
